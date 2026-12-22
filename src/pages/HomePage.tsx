@@ -165,60 +165,60 @@ export default function HomePage() {
               speed={0.8}
               lift={0.2}
               followPointer={true}
-              className="rounded-3xl border-2 border-cyan-500/50 bg-[#061829]/95 p-8 md:p-10 shadow-[0_25px_60px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
+              className="rounded-3xl border-2 border-cyan-400/60 bg-[#030e1a] p-6 sm:p-8 shadow-[0_25px_60px_rgba(0,0,0,0.95)]"
             >
-              <div className="grid grid-cols-1 md:grid-cols-4 gap-6 text-center md:text-left">
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
-                    <Anchor className="w-6 h-6" />
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-6 text-left">
+                <div className="flex items-center gap-4 p-4 rounded-2xl bg-[#081b2e]/90 border border-cyan-500/30 shadow-md">
+                  <div className="w-12 h-12 rounded-xl bg-cyan-500/20 border border-cyan-400/60 flex items-center justify-center text-cyan-300 flex-shrink-0 shadow-md">
+                    <Anchor className="w-6 h-6 text-cyan-300" />
                   </div>
                   <div>
-                    <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
+                    <h4 className="text-sm sm:text-base font-extrabold text-white tracking-wide">
                       {t("Only Local Operator", "Único Operador Local")}
                     </h4>
-                    <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
+                    <p className="text-xs sm:text-sm text-cyan-100 font-medium mt-0.5 leading-snug">
                       {t("Zero crowd dive sites in Cuajiniquil", "Sitios sin otras embarcaciones")}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
-                    <Users className="w-6 h-6" />
+                <div className="flex items-center gap-4 p-4 rounded-2xl bg-[#081b2e]/90 border border-cyan-500/30 shadow-md">
+                  <div className="w-12 h-12 rounded-xl bg-cyan-500/20 border border-cyan-400/60 flex items-center justify-center text-cyan-300 flex-shrink-0 shadow-md">
+                    <Users className="w-6 h-6 text-cyan-300" />
                   </div>
                   <div>
-                    <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
+                    <h4 className="text-sm sm:text-base font-extrabold text-white tracking-wide">
                       {t("Family-Run Experts", "Empresa Familiar")}
                     </h4>
-                    <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
+                    <p className="text-xs sm:text-sm text-cyan-100 font-medium mt-0.5 leading-snug">
                       {t("Mainor, family & guide Steven", "Mainor, familia y guía Steven")}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
-                    <ShieldCheck className="w-6 h-6" />
+                <div className="flex items-center gap-4 p-4 rounded-2xl bg-[#081b2e]/90 border border-cyan-500/30 shadow-md">
+                  <div className="w-12 h-12 rounded-xl bg-cyan-500/20 border border-cyan-400/60 flex items-center justify-center text-cyan-300 flex-shrink-0 shadow-md">
+                    <ShieldCheck className="w-6 h-6 text-cyan-300" />
                   </div>
                   <div>
-                    <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
+                    <h4 className="text-sm sm:text-base font-extrabold text-white tracking-wide">
                       {t("Sanitized Top Gear", "Equipo Higiénico")}
                     </h4>
-                    <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
+                    <p className="text-xs sm:text-sm text-cyan-100 font-medium mt-0.5 leading-snug">
                       {t("Impeccably maintained & disinfected", "Inspeccionado y desinfectado")}
                     </p>
                   </div>
                 </div>
 
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
-                    <Sparkles className="w-6 h-6" />
+                <div className="flex items-center gap-4 p-4 rounded-2xl bg-[#081b2e]/90 border border-cyan-500/30 shadow-md">
+                  <div className="w-12 h-12 rounded-xl bg-cyan-500/20 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-md">
+                    <Sparkles className="w-6 h-6 text-cyan-300" />
                   </div>
                   <div>
-                    <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
+                    <h4 className="text-sm sm:text-base font-extrabold text-white tracking-wide">
                       {t("Short-Notice Diving", "Atención Rápida")}
                     </h4>
-                    <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
+                    <p className="text-xs sm:text-sm text-cyan-100 font-medium mt-0.5 leading-snug">
                       {t("Flexible booking & warm hospitality", "Reservas a corto plazo")}
                     </p>
                   </div>
