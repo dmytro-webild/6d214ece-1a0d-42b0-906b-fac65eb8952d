@@ -1,5 +1,5 @@
 import { useState, useEffect } from "react";
-import { Anchor, Menu, X, Globe, MessageSquare } from "lucide-react";
+import { Menu, X, Globe, MessageSquare } from "lucide-react";
 import { useLanguage } from "@/utils/language";
 
 export default function Navbar() {
@@ -33,17 +33,13 @@ export default function Navbar() {
       }`}
     >
       <div className="w-content-width mx-auto flex items-center justify-between px-4">
-        {/* Black Version Logo */}
+        {/* Black Version Logo Photo */}
         <a href="#hero" className="flex items-center gap-3 group">
-          <div className="bg-black text-white px-3.5 py-1.5 rounded-xl border border-white/20 shadow-xl flex items-center gap-2.5 transition-transform group-hover:scale-105">
-            <div className="w-7 h-7 rounded-lg bg-cyan-500/20 border border-cyan-400/40 flex items-center justify-center text-cyan-300">
-              <Anchor className="w-4 h-4" />
-            </div>
-            <div className="flex flex-col">
-              <span className="text-xs font-black tracking-wider text-white uppercase leading-tight">Centro de Buceo</span>
-              <span className="text-[9px] font-bold tracking-widest text-cyan-400 uppercase leading-none">Cuajiniquil · Costa Rica</span>
-            </div>
-          </div>
+          <img
+            src="https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211991-tweb71zh.jpg"
+            alt="Centro de Buceo Cuajiniquil Logo"
+            className="h-10 md:h-12 w-auto rounded-xl border border-white/20 shadow-xl object-contain bg-black transition-transform group-hover:scale-105"
+          />
         </a>
 
         {/* Desktop Nav Links */}
@@ -74,9 +70,7 @@ export default function Navbar() {
           </button>
 
           <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+            href="#contact"
             className="primary-button inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-bold text-white shadow-lg transition-transform hover:scale-105"
           >
             <MessageSquare className="w-3.5 h-3.5 fill-current" />
