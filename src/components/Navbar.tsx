@@ -28,18 +28,20 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[#030a12]/95 backdrop-blur-md border-b border-white/10 shadow-xl py-2.5"
-          : "bg-gradient-to-b from-[#030a12]/90 to-transparent py-4"
+          ? "bg-[#020a14]/98 backdrop-blur-xl border-b border-cyan-500/30 shadow-[0_4px_30px_rgba(0,0,0,0.85)] py-3"
+          : "bg-gradient-to-b from-[#020a14] via-[#020a14]/90 via-70% to-transparent py-4"
       }`}
     >
       <div className="w-content-width mx-auto flex items-center justify-between px-4">
-        {/* Black Version Logo Photo */}
-        <a href="#hero" className="flex items-center gap-3 group">
-          <img
-            src="https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211991-tweb71zh.jpg"
-            alt="Centro de Buceo Cuajiniquil Logo"
-            className="h-10 md:h-12 w-auto rounded-xl border border-white/20 shadow-xl object-contain bg-black transition-transform group-hover:scale-105"
-          />
+        {/* Black Version Logo Photo - Enlarged & High Contrast Background */}
+        <a href="#hero" className="flex items-center gap-3 group relative">
+          <div className="relative flex items-center justify-center p-1 md:p-1.5 rounded-2xl bg-slate-950/95 border-2 border-cyan-400/50 shadow-[0_0_20px_rgba(6,182,212,0.35)] backdrop-blur-md group-hover:border-cyan-300 group-hover:shadow-[0_0_25px_rgba(6,182,212,0.6)] transition-all duration-300">
+            <img
+              src="https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211991-tweb71zh.jpg"
+              alt="Centro de Buceo Cuajiniquil Logo"
+              className="h-14 md:h-18 lg:h-20 w-auto rounded-xl object-contain bg-black shadow-md transition-transform group-hover:scale-[1.02]"
+            />
+          </div>
         </a>
 
         {/* Desktop Nav Links */}
