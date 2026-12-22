@@ -22,14 +22,18 @@ import {
   Waves,
   HeartHandshake,
   Mail,
+  MapPin,
+  ExternalLink,
 } from "lucide-react";
 
 const UPLOADED_IMAGES = {
-  img1: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211988-8hv705v1.jpg",
-  img2: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211990-dxb3ypa0.jpg",
-  img3: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211991-b0gn4t85.jpg",
-  img4: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211991-tweb71zh.jpg",
-  img5: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211992-td6j64e3.jpg",
+  coastalReef: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797972128865-szu2az90.jpg",
+  mainorBarracuda: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797972128867-fghd83b8.jpg",
+  logoBlack: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211991-tweb71zh.jpg",
+  shark: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211991-b0gn4t85.jpg",
+  manta: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211990-dxb3ypa0.jpg",
+  whale: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211988-8hv705v1.jpg",
+  diver: "https://storage.googleapis.com/webild/users/user_3NjvJ1Yq1LSyA9R259uJl1USIa5/uploaded-1797968211992-td6j64e3.jpg",
 };
 
 export default function HomePage() {
@@ -88,28 +92,28 @@ export default function HomePage() {
 
   const carouselItems = [
     {
-      image: UPLOADED_IMAGES.img1,
+      image: UPLOADED_IMAGES.mainorBarracuda,
       title: t("2-Tank Local Reef Dives", "Salida de Buceo de 2 Tanques"),
       subtitle: t("Uncrowded reefs, sharks, turtles & rays", "Arrecifes vírgenes, tiburones, tortugas y rayas"),
     },
     {
-      image: UPLOADED_IMAGES.img2,
+      image: UPLOADED_IMAGES.shark,
       title: t("White-Tip Shark Sanctuary", "Santuario de Tiburones de Arrecife"),
       subtitle: t("Exclusive shark observation points in Cuajiniquil", "Puntos exclusivos de observación de tiburones en Cuajiniquil"),
     },
     {
-      image: UPLOADED_IMAGES.img3,
+      image: UPLOADED_IMAGES.diver,
       title: t("Discover Scuba Diving", "Bautizo de Buceo (Discover Scuba)"),
       subtitle: t("No prior certification needed · Family friendly instruction", "Sin experiencia previa · Instrucción personalizada"),
     },
     {
-      image: UPLOADED_IMAGES.img4,
+      image: UPLOADED_IMAGES.coastalReef,
       title: t("Ocean Snorkeling Tour", "Tour de Snorkel en Alta Mar"),
       subtitle: t("Half-day coastal boat trip with full gear included", "Excursión en bote por la costa con equipo incluido"),
     },
     {
-      image: UPLOADED_IMAGES.img5,
-      title: t("Private Custom Charters", "Chárter Privado de Buceo"),
+      image: UPLOADED_IMAGES.manta,
+      title: t("Giant Manta & Wildlife Charters", "Mantas Gigantes y Vida Marina"),
       subtitle: t("Tailored dive itineraries for small groups & photography", "Itinerarios a medida para grupos pequeños y fotografía"),
     },
   ];
@@ -120,19 +124,20 @@ export default function HomePage() {
       <div id="hero" data-section="hero" className="relative">
         <ScreenWellHero
           screens={[
-            UPLOADED_IMAGES.img1,
-            UPLOADED_IMAGES.img2,
-            UPLOADED_IMAGES.img3,
-            UPLOADED_IMAGES.img4,
-            UPLOADED_IMAGES.img5,
+            UPLOADED_IMAGES.coastalReef,
+            UPLOADED_IMAGES.mainorBarracuda,
+            UPLOADED_IMAGES.shark,
+            UPLOADED_IMAGES.manta,
+            UPLOADED_IMAGES.whale,
+            UPLOADED_IMAGES.diver,
           ]}
           title={t(
-            "Uncrowded Diving in the Heart of Cuajiniquil",
-            "Buceo Sin Multitudes en el Corazón de Cuajiniquil"
+            "Uncrowded Diving in the heart of Costa Rica.",
+            "Buceo Sin Multitudes en el Corazón de Costa Rica."
           )}
           primaryButton={{
             text: t("Book a Dive", "Reservar Buceo"),
-            href: whatsappUrl,
+            href: "#contact",
           }}
           secondaryButton={{
             text: t("Explore Dives", "Explorar Salidas"),
@@ -301,11 +306,12 @@ export default function HomePage() {
             </div>
             <SpinningPhotoRing
               items={[
-                { imageSrc: UPLOADED_IMAGES.img1 },
-                { imageSrc: UPLOADED_IMAGES.img2 },
-                { imageSrc: UPLOADED_IMAGES.img3 },
-                { imageSrc: UPLOADED_IMAGES.img4 },
-                { imageSrc: UPLOADED_IMAGES.img5 },
+                { imageSrc: UPLOADED_IMAGES.coastalReef },
+                { imageSrc: UPLOADED_IMAGES.mainorBarracuda },
+                { imageSrc: UPLOADED_IMAGES.shark },
+                { imageSrc: UPLOADED_IMAGES.manta },
+                { imageSrc: UPLOADED_IMAGES.whale },
+                { imageSrc: UPLOADED_IMAGES.diver },
               ]}
             />
           </Reveal>
@@ -340,7 +346,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <Reveal variant="up" delay={0.1} className="bg-card border border-white/10 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyan-400/50 transition-all">
               <div className="relative h-48 overflow-hidden">
-                <img src={UPLOADED_IMAGES.img1} alt="2-Tank Dive" className="w-full h-full object-cover" />
+                <img src={UPLOADED_IMAGES.shark} alt="2-Tank Dive" className="w-full h-full object-cover" />
               </div>
               <div className="p-6 flex-grow flex flex-col justify-between space-y-4">
                 <div>
@@ -357,7 +363,7 @@ export default function HomePage() {
                     <li className="flex items-center gap-1.5"><CheckCircle className="w-3.5 h-3.5 text-cyan-400" /> {t("Small groups guaranteed", "Grupos reducidos garantizados")}</li>
                   </ul>
                 </div>
-                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="primary-button w-full text-center py-2.5 rounded-xl text-xs font-bold text-white block">
+                <a href="#contact" className="primary-button w-full text-center py-2.5 rounded-xl text-xs font-bold text-white block">
                   {t("Book 2-Tank Dive", "Reservar 2 Tanques")}
                 </a>
               </div>
@@ -365,7 +371,7 @@ export default function HomePage() {
 
             <Reveal variant="up" delay={0.2} className="bg-card border border-white/10 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyan-400/50 transition-all">
               <div className="relative h-48 overflow-hidden">
-                <img src={UPLOADED_IMAGES.img3} alt="Discover Scuba" className="w-full h-full object-cover" />
+                <img src={UPLOADED_IMAGES.diver} alt="Discover Scuba" className="w-full h-full object-cover" />
               </div>
               <div className="p-6 flex-grow flex flex-col justify-between space-y-4">
                 <div>
@@ -382,7 +388,7 @@ export default function HomePage() {
                     <li className="flex items-center gap-1.5"><CheckCircle className="w-3.5 h-3.5 text-cyan-400" /> {t("1-on-1 instructor focus", "Atención personalizada")}</li>
                   </ul>
                 </div>
-                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="primary-button w-full text-center py-2.5 rounded-xl text-xs font-bold text-white block">
+                <a href="#contact" className="primary-button w-full text-center py-2.5 rounded-xl text-xs font-bold text-white block">
                   {t("Book Discover Scuba", "Reservar Bautizo")}
                 </a>
               </div>
@@ -390,7 +396,7 @@ export default function HomePage() {
 
             <Reveal variant="up" delay={0.3} className="bg-card border border-white/10 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyan-400/50 transition-all">
               <div className="relative h-48 overflow-hidden">
-                <img src={UPLOADED_IMAGES.img4} alt="Snorkeling Excursion" className="w-full h-full object-cover" />
+                <img src={UPLOADED_IMAGES.coastalReef} alt="Coastal Snorkeling Tour" className="w-full h-full object-cover" />
               </div>
               <div className="p-6 flex-grow flex flex-col justify-between space-y-4">
                 <div>
@@ -407,7 +413,7 @@ export default function HomePage() {
                     <li className="flex items-center gap-1.5"><CheckCircle className="w-3.5 h-3.5 text-cyan-400" /> {t("Fresh fruit & cold drinks", "Fruta fresca y bebidas frías")}</li>
                   </ul>
                 </div>
-                <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="primary-button w-full text-center py-2.5 rounded-xl text-xs font-bold text-white block">
+                <a href="#contact" className="primary-button w-full text-center py-2.5 rounded-xl text-xs font-bold text-white block">
                   {t("Book Snorkeling", "Reservar Snorkel")}
                 </a>
               </div>
@@ -512,9 +518,9 @@ export default function HomePage() {
             <Reveal variant="up" className="relative">
               <div className="relative rounded-3xl overflow-hidden border border-white/15 shadow-2xl">
                 <img
-                  src={UPLOADED_IMAGES.img3}
-                  alt="Mainor and Family Dive Boat"
-                  className="w-full h-[450px] object-cover"
+                  src={UPLOADED_IMAGES.mainorBarracuda}
+                  alt="Mainor diving underwater with giant school of fish in Cuajiniquil"
+                  className="w-full h-[480px] object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#030c17] via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 p-4 rounded-2xl bg-card/80 backdrop-blur-md border border-white/10">
@@ -676,11 +682,19 @@ export default function HomePage() {
 
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center flex-shrink-0">
-                    <Compass className="w-5 h-5" />
+                    <MapPin className="w-5 h-5" />
                   </div>
                   <div>
                     <div className="font-bold text-white">{t("Dive Center Location", "Ubicación")}</div>
-                    <div>Cuajiniquil, Santa Elena, Guanacaste, Costa Rica</div>
+                    <a
+                      href="https://maps.google.com/?q=Cuajiniquil+Guanacaste+Costa+Rica"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-cyan-300 hover:underline font-semibold flex items-center gap-1.5 mt-0.5"
+                    >
+                      <span>Cuajiniquil, Santa Elena, Guanacaste, Costa Rica</span>
+                      <ExternalLink className="w-3.5 h-3.5 inline" />
+                    </a>
                   </div>
                 </div>
 
