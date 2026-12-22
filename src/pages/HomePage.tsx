@@ -21,6 +21,7 @@ import {
   Clock,
   Waves,
   HeartHandshake,
+  Mail,
 } from "lucide-react";
 
 const UPLOADED_IMAGES = {
@@ -35,7 +36,7 @@ export default function HomePage() {
   const { t } = useLanguage();
   const form = useSiteForm();
 
-  const whatsappUrl = "https://wa.me/50688888888?text=Hello%20Centro%20de%20Buceo%20Cuajiniquil,%20I%20would%20like%20to%20book%20a%20dive!";
+  const whatsappUrl = "https://wa.me/50689848836?text=Hello%20Centro%20de%20Buceo%20Cuajiniquil,%20I%20would%20like%20to%20book%20a%20dive!";
 
   const reviews = [
     {
@@ -130,77 +131,77 @@ export default function HomePage() {
             "Buceo Sin Multitudes en el Corazón de Cuajiniquil"
           )}
           primaryButton={{
-            text: t("Book via WhatsApp", "Reservar WhatsApp"),
+            text: t("Book a Dive", "Reservar Buceo"),
             href: whatsappUrl,
           }}
           secondaryButton={{
             text: t("Explore Dives", "Explorar Salidas"),
             href: "#tours",
           }}
-          length={2.2}
+          length={1.2}
         />
 
-        {/* FLUID GRADIENT MOVES BEHIND HERO BANNER HIGHLIGHTS */}
-        <div className="relative -mt-20 z-10 w-content-width mx-auto px-4">
+        {/* FLUID GRADIENT MOVES BEHIND HIGH-CONTRAST HERO HIGHLIGHTS BANNER */}
+        <div className="relative -mt-36 md:-mt-48 z-20 w-content-width mx-auto px-4">
           <FluidPanel
             seed={4}
             speed={0.8}
             lift={0.2}
             followPointer={true}
-            className="rounded-3xl border border-white/15 bg-card/60 backdrop-blur-xl p-8 md:p-12 shadow-2xl"
+            className="rounded-3xl border-2 border-cyan-500/50 bg-[#061829] p-8 md:p-10 shadow-[0_25px_60px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
           >
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6 text-center md:text-left">
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-400/30 flex items-center justify-center text-cyan-300 flex-shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
                   <Anchor className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-white">
+                  <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
                     {t("Only Local Operator", "Único Operador Local")}
                   </h4>
-                  <p className="text-xs text-slate-300 mt-0.5">
+                  <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
                     {t("Zero crowd dive sites in Cuajiniquil", "Sitios sin otras embarcaciones")}
                   </p>
                 </div>
               </div>
 
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-400/30 flex items-center justify-center text-cyan-300 flex-shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
                   <Users className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-white">
+                  <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
                     {t("Family-Run Experts", "Empresa Familiar")}
                   </h4>
-                  <p className="text-xs text-slate-300 mt-0.5">
+                  <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
                     {t("Mainor, family & guide Steven", "Mainor, familia y guía Steven")}
                   </p>
                 </div>
               </div>
 
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-400/30 flex items-center justify-center text-cyan-300 flex-shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
                   <ShieldCheck className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-white">
+                  <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
                     {t("Sanitized Top Gear", "Equipo Higiénico")}
                   </h4>
-                  <p className="text-xs text-slate-300 mt-0.5">
+                  <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
                     {t("Impeccably maintained & disinfected", "Inspeccionado y desinfectado")}
                   </p>
                 </div>
               </div>
 
               <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-cyan-500/20 border border-cyan-400/30 flex items-center justify-center text-cyan-300 flex-shrink-0">
+                <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
                   <Sparkles className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-white">
+                  <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
                     {t("Short-Notice Diving", "Atención Rápida")}
                   </h4>
-                  <p className="text-xs text-slate-300 mt-0.5">
+                  <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
                     {t("Flexible booking & warm hospitality", "Reservas a corto plazo")}
                   </p>
                 </div>
@@ -654,9 +655,21 @@ export default function HomePage() {
                     <MessageSquare className="w-5 h-5" />
                   </div>
                   <div>
-                    <div className="font-bold text-white">{t("WhatsApp (Fastest Response)", "WhatsApp (Respuesta Rápida)")}</div>
-                    <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:underline">
-                      (555) 320-8800
+                    <div className="font-bold text-white">{t("WhatsApp / Direct Phone", "WhatsApp / Teléfono Directo")}</div>
+                    <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="text-cyan-300 hover:underline font-semibold">
+                      +506 8984 8836
+                    </a>
+                  </div>
+                </div>
+
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-xl bg-cyan-500/20 text-cyan-400 flex items-center justify-center flex-shrink-0">
+                    <Mail className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <div className="font-bold text-white">{t("Direct Email", "Correo Electrónico")}</div>
+                    <a href="mailto:minorlara@hotmail.com" className="text-cyan-300 hover:underline font-semibold">
+                      minorlara@hotmail.com
                     </a>
                   </div>
                 </div>

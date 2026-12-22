@@ -3,7 +3,7 @@ import { useLanguage } from "@/utils/language";
 
 export default function FloatingWhatsApp() {
   const { t } = useLanguage();
-  const whatsappUrl = "https://wa.me/50688888888?text=Hello%20Centro%20de%20Buceo%20Cuajiniquil,%20I%20would%20like%20to%20book%20a%20dive!";
+  const whatsappUrl = "https://wa.me/50689848836?text=Hello%20Centro%20de%20Buceo%20Cuajiniquil,%20I%20would%20like%20to%20book%20a%20dive!";
 
   return (
     <a
