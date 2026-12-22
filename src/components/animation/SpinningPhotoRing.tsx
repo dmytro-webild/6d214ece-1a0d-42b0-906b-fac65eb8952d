@@ -135,15 +135,15 @@ const SpinningPhotoRing = ({ items = DEFAULT_ITEMS }: SpinningPhotoRingProps) =>
   }, [items.length]);
 
   return (
-    <div ref={bleedRef} className="relative mx-[calc(50%-50vw+var(--sbw,0px)/2)] flex min-h-[70vh] w-[calc(100vw-var(--sbw,0px))] max-w-none items-center justify-center overflow-hidden py-12">
+    <div ref={bleedRef} className="relative mx-[calc(50%-50vw+var(--sbw,0px)/2)] flex min-h-[85vh] md:min-h-[95vh] w-[calc(100vw-var(--sbw,0px))] max-w-none items-center justify-center overflow-hidden py-16">
       <div
         ref={wrapRef}
-        className="relative z-10 mx-auto flex h-[45vw] min-h-[350px] max-h-[600px] w-[80vw] items-center justify-center text-[1vw] perspective-[90vw] transform-3d"
+        className="relative z-10 mx-auto flex h-[52vw] min-h-[420px] max-h-[750px] w-[85vw] items-center justify-center text-[1.1vw] perspective-[85vw] transform-3d"
       >
         {panels.map((panel, index) => (
           <div
             key={index}
-            className={cn("absolute z-0 flex h-[32em] w-[11em] flex-none flex-col items-stretch", index % 2 === 0 ? "justify-between" : "justify-center")}
+            className={cn("absolute z-0 flex h-[38em] w-[13.5em] flex-none flex-col items-stretch", index % 2 === 0 ? "justify-between" : "justify-center")}
           >
             {panel.map((item, itemIndex) => (
               <div key={itemIndex} data-content className="relative aspect-square w-full overflow-hidden rounded-xl border border-white/20 shadow-2xl">

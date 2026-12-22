@@ -131,7 +131,18 @@ export default function HomePage() {
             UPLOADED_IMAGES.whale,
             UPLOADED_IMAGES.diver,
           ]}
-          title={t(
+          title={
+            <span>
+              <span className="font-accent italic font-normal text-cyan-300 drop-shadow-[0_0_25px_rgba(0,212,231,0.6)]">
+                {t("Uncrowded Diving", "Buceo Sin Multitudes")}
+              </span>{" "}
+              {t("in the heart of", "en el corazón de")}{" "}
+              <span className="font-accent italic font-normal text-cyan-300 drop-shadow-[0_0_25px_rgba(0,212,231,0.6)]">
+                {t("Costa Rica", "Costa Rica")}
+              </span>.
+            </span>
+          }
+          ariaLabel={t(
             "Uncrowded Diving in the heart of Costa Rica.",
             "Buceo Sin Multitudes en el Corazón de Costa Rica."
           )}
@@ -143,76 +154,78 @@ export default function HomePage() {
             text: t("Explore Dives", "Explorar Salidas"),
             href: "#tours",
           }}
-          length={1.2}
+          length={1.3}
         />
 
         {/* FLUID GRADIENT MOVES BEHIND HIGH-CONTRAST HERO HIGHLIGHTS BANNER */}
-        <div className="relative -mt-36 md:-mt-48 z-20 w-content-width mx-auto px-4">
-          <FluidPanel
-            seed={4}
-            speed={0.8}
-            lift={0.2}
-            followPointer={true}
-            className="rounded-3xl border-2 border-cyan-500/50 bg-[#061829] p-8 md:p-10 shadow-[0_25px_60px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
-          >
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6 text-center md:text-left">
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
-                  <Anchor className="w-6 h-6" />
+        <div className="relative -mt-32 md:-mt-44 z-20 w-content-width mx-auto px-4 pb-12">
+          <Reveal variant="up" delay={0.1}>
+            <FluidPanel
+              seed={4}
+              speed={0.8}
+              lift={0.2}
+              followPointer={true}
+              className="rounded-3xl border-2 border-cyan-500/50 bg-[#061829]/95 p-8 md:p-10 shadow-[0_25px_60px_rgba(0,0,0,0.9)] backdrop-blur-2xl"
+            >
+              <div className="grid grid-cols-1 md:grid-cols-4 gap-6 text-center md:text-left">
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
+                    <Anchor className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
+                      {t("Only Local Operator", "Único Operador Local")}
+                    </h4>
+                    <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
+                      {t("Zero crowd dive sites in Cuajiniquil", "Sitios sin otras embarcaciones")}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
-                    {t("Only Local Operator", "Único Operador Local")}
-                  </h4>
-                  <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
-                    {t("Zero crowd dive sites in Cuajiniquil", "Sitios sin otras embarcaciones")}
-                  </p>
-                </div>
-              </div>
 
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
-                  <Users className="w-6 h-6" />
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
+                    <Users className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
+                      {t("Family-Run Experts", "Empresa Familiar")}
+                    </h4>
+                    <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
+                      {t("Mainor, family & guide Steven", "Mainor, familia y guía Steven")}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
-                    {t("Family-Run Experts", "Empresa Familiar")}
-                  </h4>
-                  <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
-                    {t("Mainor, family & guide Steven", "Mainor, familia y guía Steven")}
-                  </p>
-                </div>
-              </div>
 
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
-                  <ShieldCheck className="w-6 h-6" />
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
+                    <ShieldCheck className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
+                      {t("Sanitized Top Gear", "Equipo Higiénico")}
+                    </h4>
+                    <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
+                      {t("Impeccably maintained & disinfected", "Inspeccionado y desinfectado")}
+                    </p>
+                  </div>
                 </div>
-                <div>
-                  <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
-                    {t("Sanitized Top Gear", "Equipo Higiénico")}
-                  </h4>
-                  <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
-                    {t("Impeccably maintained & disinfected", "Inspeccionado y desinfectado")}
-                  </p>
-                </div>
-              </div>
 
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
-                  <Sparkles className="w-6 h-6" />
-                </div>
-                <div>
-                  <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
-                    {t("Short-Notice Diving", "Atención Rápida")}
-                  </h4>
-                  <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
-                    {t("Flexible booking & warm hospitality", "Reservas a corto plazo")}
-                  </p>
+                <div className="flex items-center gap-4">
+                  <div className="w-12 h-12 rounded-2xl bg-cyan-500/30 border border-cyan-400/60 flex items-center justify-center text-cyan-200 flex-shrink-0 shadow-lg">
+                    <Sparkles className="w-6 h-6" />
+                  </div>
+                  <div>
+                    <h4 className="text-base font-extrabold text-white tracking-wide drop-shadow">
+                      {t("Short-Notice Diving", "Atención Rápida")}
+                    </h4>
+                    <p className="text-xs text-cyan-100 font-medium mt-1 leading-snug drop-shadow-sm">
+                      {t("Flexible booking & warm hospitality", "Reservas a corto plazo")}
+                    </p>
+                  </div>
                 </div>
               </div>
-            </div>
-          </FluidPanel>
+            </FluidPanel>
+          </Reveal>
         </div>
       </div>
 
@@ -225,7 +238,10 @@ export default function HomePage() {
               <span>{t("Unexploited North Pacific Reefs", "Arrecifes Vírgenes del Pacífico Norte")}</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
-              {t("Why Dive With Centro de Buceo Cuajiniquil?", "¿Por Qué Bucear Con Nosotros en Cuajiniquil?")}
+              {t("Why Dive With ", "¿Por Qué Bucear Con ")}
+              <span className="font-accent italic font-normal text-cyan-300">
+                {t("Centro de Buceo Cuajiniquil?", "Centro de Buceo Cuajiniquil?")}
+              </span>
             </h2>
             <p className="text-slate-300 text-base md:text-lg mt-4 leading-relaxed">
               {t(
@@ -327,7 +343,10 @@ export default function HomePage() {
               <span>{t("Dive Packages & Excursions", "Tours y Excursiones de Buceo")}</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight">
-              {t("Explore Our Diving Experiences", "Nuestras Experiencias de Buceo")}
+              {t("Explore Our ", "Explora Nuestras ")}
+              <span className="font-accent italic font-normal text-cyan-300">
+                {t("Diving Experiences", "Experiencias de Buceo")}
+              </span>
             </h2>
             <p className="text-slate-300 text-base mt-4 leading-relaxed">
               {t(
@@ -431,7 +450,10 @@ export default function HomePage() {
               <span>{t("Certification Courses", "Cursos y Certificaciones")}</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight">
-              {t("Become a Certified Scuba Diver", "Conviértete en Buzo Certificado")}
+              {t("Become a ", "Conviértete en ")}
+              <span className="font-accent italic font-normal text-cyan-300">
+                {t("Certified Scuba Diver", "Buzo Certificado")}
+              </span>
             </h2>
             <p className="text-slate-300 text-base mt-4 leading-relaxed">
               {t(
@@ -545,10 +567,11 @@ export default function HomePage() {
                 <span>{t("Family Heritage & Conservation", "Herencia Familiar y Conservación")}</span>
               </div>
               <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
-                {t(
-                  "Meet Mainor and His Family in Cuajiniquil",
-                  "Conoce a Mainor y su Familia en Cuajiniquil"
-                )}
+                {t("Meet ", "Conoce a ")}
+                <span className="font-accent italic font-normal text-cyan-300">
+                  {t("Mainor & His Family", "Mainor y su Familia")}
+                </span>
+                {t(" in Cuajiniquil", " en Cuajiniquil")}
               </h2>
               <p className="text-slate-300 text-sm md:text-base leading-relaxed">
                 {t(
@@ -590,7 +613,11 @@ export default function HomePage() {
               <span>{t("Verified Facebook Reviews", "Opiniones Verificadas de Facebook")}</span>
             </div>
             <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight">
-              {t("What Divers Say About Us", "Lo Que Dicen Nuestros Buzos")}
+              {t("What ", "Lo Que ")}
+              <span className="font-accent italic font-normal text-cyan-300">
+                {t("Divers Say", "Dicen Nuestros Buzos")}
+              </span>
+              {t(" About Us", " Sobre Nosotros")}
             </h2>
             <p className="text-slate-300 text-base mt-4 leading-relaxed">
               {t(
@@ -643,10 +670,10 @@ export default function HomePage() {
                 <span>{t("Reservations & Inquiries", "Reservas y Consultas")}</span>
               </div>
               <h2 className="text-3xl md:text-5xl font-extrabold text-white tracking-tight leading-tight">
-                {t(
-                  "Ready to Explore Cuajiniquil Underwater?",
-                  "¿Listo Para Explorar el Fondo Marino de Cuajiniquil?"
-                )}
+                {t("Ready to Explore ", "¿Listo Para Explorar ")}
+                <span className="font-accent italic font-normal text-cyan-300">
+                  {t("Cuajiniquil Underwater?", "el Fondo Marino de Cuajiniquil?")}
+                </span>
               </h2>
               <p className="text-slate-300 text-sm md:text-base leading-relaxed">
                 {t(
