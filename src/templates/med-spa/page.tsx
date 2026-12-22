@@ -20,7 +20,7 @@ export default function MedSpaTemplate() {
         <SiteBackgroundSlot />
 
         <NavbarCentered
-          logo="Lumière Med Spa"
+          logo="Centro de Buceo Cuajiniquil"
           navItems={[
             { name: "Services", href: "#services" },
             { name: "Results", href: "#results" },
@@ -152,7 +152,7 @@ export default function MedSpaTemplate() {
         <div id="testimonials" data-section="testimonials">
           <TestimonialTrustCard
             textAnimation="fade-blur"
-            quote="The results are so natural — my friends just say I look well-rested. The team at Lumière made me feel completely comfortable from the first consultation."
+            quote="The results are so natural — my friends just say I look well-rested. The team at Centro de Buceo Cuajiniquil made me feel completely comfortable from the first consultation."
             rating={5}
             author="Olivia M., Botox Client"
             avatars={[
@@ -250,7 +250,7 @@ export default function MedSpaTemplate() {
         </div>
 
         <FooterSimpleCard
-          brand="Lumière Med Spa"
+          brand="Centro de Buceo Cuajiniquil"
           columns={[
             {
               title: "Treatments",
@@ -280,7 +280,7 @@ export default function MedSpaTemplate() {
               ],
             },
           ]}
-          copyright="© 2026 Lumière Med Spa"
+          copyright="© 2026 Centro de Buceo Cuajiniquil"
           links={[
             { label: "Privacy", href: "#" },
             { label: "Terms", href: "#" },

@@ -4,19 +4,20 @@
 @import "./styles/animations.css";
 
 :root {
-  /* @colorThemes/lightTheme/roseMauve */
-  --background: #fdf8f8;
-  --card: #feeaee;
-  --foreground: #2d1f2b;
-  --primary-cta: #d5799b;
+  /* Diving Center Cuajiniquil - Ocean Eco-Dive Theme */
+  --background: #071524;
+  --card: #0e243a;
+  --foreground: #f0f7ff;
+  --primary-cta: #00b4d8;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #f5e8ec;
-  --secondary-cta-text: #2d1f2b;
-  --accent: #d5799b;
-  --background-accent: #d4a0b5;
+  --secondary-cta: #16385c;
+  --secondary-cta-text: #e0f2fe;
+  --accent: #00d4e7;
+  --background-accent: #028090;
+  --deep: #030a12;
 
   /* @layout/border-radius/soft */
-  --radius: 1.5rem;
+  --radius: 1rem;
 
   /* @layout/content-width/medium */
   --width-content-width: clamp(40rem, 72.5vw, 100rem);
