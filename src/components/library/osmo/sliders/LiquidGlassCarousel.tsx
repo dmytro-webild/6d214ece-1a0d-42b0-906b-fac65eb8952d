@@ -708,7 +708,7 @@ const LiquidGlassCarousel = ({ items = defaultItems, wheel = "horizontal", lensC
   return (
     <section
       ref={wrapperRef}
-      className={cn("relative flex min-h-[60vh] max-h-[700px] h-[70vh] items-center justify-center overflow-clip bg-background text-foreground py-8", className)}
+      className={cn("relative flex min-h-[75vh] md:min-h-[85vh] max-h-[920px] h-[85vh] items-center justify-center overflow-clip bg-background text-foreground py-10 rounded-3xl border border-white/10 shadow-2xl", className)}
     >
       <canvas
         ref={canvasRef}
@@ -757,23 +757,23 @@ const LiquidGlassCarousel = ({ items = defaultItems, wheel = "horizontal", lensC
       </div>
       {canvasOn && current && (
         <>
-          <div ref={captionRef} aria-live="polite" className="pointer-events-none absolute left-1/2 top-[10%] -translate-x-1/2 px-4 text-center z-10">
-            <h3 className="text-2xl font-bold leading-tight text-white drop-shadow-md">{current.title}</h3>
-            {current.subtitle && <p className="text-sm font-medium leading-tight text-accent mt-1 drop-shadow">{current.subtitle}</p>}
+          <div ref={captionRef} aria-live="polite" className="pointer-events-none absolute left-1/2 top-[8%] -translate-x-1/2 px-6 text-center z-10 max-w-2xl">
+            <h3 className="text-2xl md:text-4xl lg:text-5xl font-extrabold leading-tight text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.9)] tracking-tight">{current.title}</h3>
+            {current.subtitle && <p className="text-base md:text-lg font-semibold leading-tight text-cyan-300 mt-2 drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)]">{current.subtitle}</p>}
           </div>
-          <div className="absolute bottom-[8%] left-1/2 flex -translate-x-1/2 items-center gap-[0.75em] z-10">
+          <div className="absolute bottom-[6%] left-1/2 flex -translate-x-1/2 items-center gap-[1em] z-10">
             <button type="button" aria-label="Previous slide" onClick={() => goRef.current(-1)} className="group/ctrl -scale-x-100 cursor-pointer rounded-full">
-              <div className="relative flex h-[3em] w-[3em] flex-none items-center justify-center rounded-full bg-card/80 text-foreground border border-white/20 backdrop-blur-md transition-transform duration-300 ease-[ease] group-hover/ctrl:-translate-y-[0.25em]">
-                <svg viewBox="0 0 18 18" fill="none" aria-hidden className="w-[40%]">
-                  <path d="M2 9h13M10 4l5 5-5 5" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
+              <div className="relative flex h-[3.5em] w-[3.5em] md:h-[4em] md:w-[4em] flex-none items-center justify-center rounded-full bg-card/90 text-foreground border border-white/30 backdrop-blur-md transition-all duration-300 ease-[ease] group-hover/ctrl:-translate-y-[0.25em] group-hover/ctrl:border-cyan-400">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden className="w-[42%]">
+                  <path d="M2 9h13M10 4l5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
             </button>
-            <p className="min-w-[4em] text-center text-sm font-bold tabular-nums text-foreground">{`${String(active + 1).padStart(2, "0")}/${String(items.length).padStart(2, "0")}`}</p>
+            <p className="min-w-[4.5em] text-center text-base md:text-lg font-extrabold tabular-nums text-white bg-black/40 px-4 py-1.5 rounded-full border border-white/20 backdrop-blur-md">{`${String(active + 1).padStart(2, "0")}/${String(items.length).padStart(2, "0")}`}</p>
             <button type="button" aria-label="Next slide" onClick={() => goRef.current(1)} className="group/ctrl cursor-pointer rounded-full">
-              <div className="relative flex h-[3em] w-[3em] flex-none items-center justify-center rounded-full bg-primary-cta text-primary-cta-text shadow-lg transition-transform duration-300 ease-[ease] group-hover/ctrl:-translate-y-[0.25em]">
-                <svg viewBox="0 0 18 18" fill="none" aria-hidden className="w-[40%]">
-                  <path d="M2 9h13M10 4l5 5-5 5" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
+              <div className="relative flex h-[3.5em] w-[3.5em] md:h-[4em] md:w-[4em] flex-none items-center justify-center rounded-full bg-cyan-500 text-white shadow-xl transition-all duration-300 ease-[ease] group-hover/ctrl:-translate-y-[0.25em] group-hover/ctrl:bg-cyan-400">
+                <svg viewBox="0 0 18 18" fill="none" aria-hidden className="w-[42%]">
+                  <path d="M2 9h13M10 4l5 5-5 5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
                 </svg>
               </div>
             </button>

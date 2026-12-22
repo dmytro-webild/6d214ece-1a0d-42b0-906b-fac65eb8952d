@@ -13,7 +13,7 @@ type Action = { text: string; href: string };
 
 type ScreenWellHeroProps = {
   screens?: string[];
-  title?: string;
+  title?: React.ReactNode;
   primaryButton?: Action;
   secondaryButton?: Action;
   length?: number;
@@ -365,13 +365,14 @@ const ScreenWellHero = ({
   }, [screens]);
 
   return (
-    <section ref={sectionRef} className={cn("relative bg-background text-foreground", className)} style={{ height: `${Math.max(1.5, length) * 100}svh` }} aria-label={ariaLabel || title}>
+    <section ref={sectionRef} className={cn("relative bg-background text-foreground", className)} style={{ height: `${Math.max(1.5, length) * 100}svh` }} aria-label={ariaLabel || (typeof title === "string" ? title : "Hero")}>
       <div className="sticky top-0 h-svh w-full overflow-hidden">
         <div ref={canvasHostRef} className="absolute inset-0" />
         <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,color-mix(in_srgb,var(--background)_55%,transparent)_0%,transparent_40%,color-mix(in_srgb,var(--background)_75%,transparent)_100%)]" />
         <div ref={fadeRef} className="pointer-events-none absolute inset-0 bg-background opacity-0" />
-        <div ref={copyRef} className="pointer-events-none absolute inset-0 flex flex-col items-center justify-center gap-6 px-5 text-center will-change-transform">
-          <h1 className={cn("max-w-[16ch] text-balance text-[clamp(2.5rem,6.5vw,6.5rem)] font-extrabold leading-[1.05] tracking-tight text-foreground [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.8))]", titleClassName)}>
+        <div className="pointer-events-none absolute bottom-0 left-0 right-0 h-36 bg-gradient-to-t from-[#071524] via-[#071524]/60 to-transparent z-10" />
+        <div ref={copyRef} className="pointer-events-none absolute inset-0 z-20 flex flex-col items-center justify-center gap-6 px-5 text-center will-change-transform">
+          <h1 className={cn("max-w-[18ch] text-balance text-[clamp(2.5rem,6.5vw,6.5rem)] font-extrabold leading-[1.05] tracking-tight text-foreground [filter:drop-shadow(0_10px_40px_rgba(0,0,0,0.8))]", titleClassName)}>
             {title}
           </h1>
           {(primaryButton || secondaryButton) && (

@@ -98,6 +98,7 @@
   /* Fonts */
   --font-sans: "Inter", sans-serif;
   --font-tight: "Inter Tight", sans-serif;
+  --font-serif: "Instrument Serif", "Playfair Display", Georgia, serif;
   --font-mono: monospace;
 
   /* Border Radius */
@@ -135,11 +136,12 @@
   scrollbar-width: thin;
   scrollbar-color: rgba(45, 74, 111, 0.3) rgba(255, 255, 255, 0);
 }
-
 html {
   scroll-behavior: smooth;
-  overscroll-behavior: none;
-  overscroll-behavior-y: none;
+}
+
+.font-accent {
+  font-family: "Instrument Serif", "Playfair Display", Georgia, serif;
 }
 
 body {
