@@ -15,76 +15,71 @@ export default function Navbar() {
 
   const navLinks = [
     { label: t("Why Us", "Por Qué Nosotros"), href: "#why-us" },
-    { label: t("Tours", "Tours de Buceo"), href: "#tours" },
+    { label: t("Tours", "Tours"), href: "#tours" },
     { label: t("Courses", "Cursos"), href: "#courses" },
     { label: t("About", "Nosotros"), href: "#about" },
     { label: t("Reviews", "Opiniones"), href: "#reviews" },
     { label: t("Contact", "Contacto"), href: "#contact" },
   ];
 
-  const whatsappUrl = "https://wa.me/50688888888?text=Hello%20Centro%20de%20Buceo%20Cuajiniquil,%20I%20would%20like%20to%20book%20a%20dive!";
+  const whatsappUrl = "https://wa.me/50689848836?text=Hello%20Centro%20de%20Buceo%20Cuajiniquil,%20I%20would%20like%20to%20book%20a%20dive!";
 
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[#071524]/90 backdrop-blur-md border-b border-white/10 shadow-lg py-3"
-          : "bg-gradient-to-b from-[#071524]/90 to-transparent py-5"
+          ? "bg-[#030a12]/95 backdrop-blur-md border-b border-white/10 shadow-xl py-2.5"
+          : "bg-gradient-to-b from-[#030a12]/90 to-transparent py-4"
       }`}
     >
       <div className="w-content-width mx-auto flex items-center justify-between px-4">
-        {/* Logo */}
-        <a href="#hero" className="flex items-center gap-2.5 text-white font-bold tracking-tight text-lg md:text-xl group">
-          <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center text-white shadow-md group-hover:scale-105 transition-transform">
-            <Anchor className="w-5 h-5" />
-          </div>
-          <div className="flex flex-col">
-            <span className="leading-tight text-white font-extrabold">Centro de Buceo</span>
-            <span className="text-2xs uppercase tracking-widest text-cyan-400 font-semibold">Cuajiniquil · Costa Rica</span>
+        {/* Black Version Logo */}
+        <a href="#hero" className="flex items-center gap-3 group">
+          <div className="bg-black text-white px-3.5 py-1.5 rounded-xl border border-white/20 shadow-xl flex items-center gap-2.5 transition-transform group-hover:scale-105">
+            <div className="w-7 h-7 rounded-lg bg-cyan-500/20 border border-cyan-400/40 flex items-center justify-center text-cyan-300">
+              <Anchor className="w-4 h-4" />
+            </div>
+            <div className="flex flex-col">
+              <span className="text-xs font-black tracking-wider text-white uppercase leading-tight">Centro de Buceo</span>
+              <span className="text-[9px] font-bold tracking-widest text-cyan-400 uppercase leading-none">Cuajiniquil · Costa Rica</span>
+            </div>
           </div>
         </a>
 
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-6">
+        {/* Desktop Nav Links */}
+        <nav className="hidden lg:flex items-center gap-6">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
-              className="text-sm font-medium text-slate-200 hover:text-cyan-400 transition-colors"
+              className="text-xs font-semibold text-slate-200 hover:text-cyan-400 transition-colors uppercase tracking-wider"
             >
               {link.label}
             </a>
           ))}
         </nav>
 
-        {/* Actions: EN/ES & CTA */}
-        <div className="hidden md:flex items-center gap-3">
+        {/* Clean Actions: EN/ES & Unified CTA Button */}
+        <div className="hidden md:flex items-center gap-4">
           <button
             type="button"
             onClick={toggleLang}
-            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-950/40 text-xs font-semibold text-cyan-300 hover:bg-cyan-900/60 transition-colors"
+            className="flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-cyan-500/30 bg-cyan-950/50 text-xs font-bold text-cyan-300 hover:bg-cyan-900/60 transition-colors"
             aria-label="Toggle language"
           >
             <Globe className="w-3.5 h-3.5" />
-            <span className={lang === "en" ? "text-cyan-200 font-bold" : "opacity-60"}>EN</span>
-            <span className="opacity-40">|</span>
-            <span className={lang === "es" ? "text-cyan-200 font-bold" : "opacity-60"}>ES</span>
+            <span className={lang === "en" ? "text-cyan-200 font-black" : "opacity-50"}>EN</span>
+            <span className="opacity-30">|</span>
+            <span className={lang === "es" ? "text-cyan-200 font-black" : "opacity-50"}>ES</span>
           </button>
 
           <a
             href={whatsappUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="primary-button inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-semibold text-white shadow-md transition-transform hover:scale-105"
+            className="primary-button inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-bold text-white shadow-lg transition-transform hover:scale-105"
           >
             <MessageSquare className="w-3.5 h-3.5 fill-current" />
-            {t("Book via WhatsApp", "Reservar WhatsApp")}
-          </a>
-
-          <a
-            href="#contact"
-            className="secondary-button inline-flex items-center px-4 py-2 rounded-full text-xs font-semibold text-slate-100 transition-transform hover:scale-105"
-          >
             {t("Book a Dive", "Reservar Buceo")}
           </a>
         </div>
@@ -94,7 +89,7 @@ export default function Navbar() {
           <button
             type="button"
             onClick={toggleLang}
-            className="flex items-center gap-1 px-2.5 py-1 rounded-full border border-cyan-500/30 bg-cyan-950/40 text-2xs font-semibold text-cyan-300"
+            className="flex items-center gap-1 px-2.5 py-1 rounded-full border border-cyan-500/30 bg-cyan-950/50 text-2xs font-bold text-cyan-300"
           >
             <Globe className="w-3 h-3" />
             <span>{lang.toUpperCase()}</span>
@@ -112,18 +107,18 @@ export default function Navbar() {
 
       {/* Mobile Menu Drawer */}
       {mobileOpen && (
-        <div className="md:hidden bg-[#071524]/95 backdrop-blur-xl border-b border-white/10 px-6 py-6 flex flex-col gap-4 animate-in slide-in-from-top duration-200">
+        <div className="md:hidden bg-[#030a12]/98 backdrop-blur-xl border-b border-white/10 px-6 py-6 flex flex-col gap-4 animate-in slide-in-from-top duration-200">
           {navLinks.map((link) => (
             <a
               key={link.href}
               href={link.href}
               onClick={() => setMobileOpen(false)}
-              className="text-base font-semibold text-slate-100 hover:text-cyan-400 py-1"
+              className="text-sm font-semibold text-slate-100 hover:text-cyan-400 py-1 uppercase tracking-wider"
             >
               {link.label}
             </a>
           ))}
-          <div className="pt-2 flex flex-col gap-2">
+          <div className="pt-2">
             <a
               href={whatsappUrl}
               target="_blank"
@@ -132,14 +127,7 @@ export default function Navbar() {
               className="primary-button flex items-center justify-center gap-2 py-3 rounded-xl text-sm font-bold text-white text-center"
             >
               <MessageSquare className="w-4 h-4 fill-current" />
-              {t("Book via WhatsApp", "Reservar por WhatsApp")}
-            </a>
-            <a
-              href="#contact"
-              onClick={() => setMobileOpen(false)}
-              className="secondary-button py-3 rounded-xl text-sm font-bold text-slate-100 text-center"
-            >
-              {t("Book a Dive", "Reservar Buceo")}
+              {t("Book a Dive via WhatsApp", "Reservar Buceo por WhatsApp")}
             </a>
           </div>
         </div>

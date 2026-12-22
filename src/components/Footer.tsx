@@ -11,11 +11,14 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 pb-12 border-b border-white/10">
           {/* Brand Info */}
           <div className="md:col-span-1 space-y-4">
-            <div className="flex items-center gap-2.5 text-white font-bold text-lg">
-              <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center text-white">
-                <Anchor className="w-5 h-5" />
+            <div className="bg-black text-white px-3.5 py-2 rounded-xl border border-white/20 shadow-xl inline-flex items-center gap-2.5">
+              <div className="w-7 h-7 rounded-lg bg-cyan-500/20 border border-cyan-400/40 flex items-center justify-center text-cyan-300">
+                <Anchor className="w-4 h-4" />
               </div>
-              <span className="font-extrabold text-white">Centro de Buceo Cuajiniquil</span>
+              <div className="flex flex-col">
+                <span className="text-xs font-black tracking-wider text-white uppercase leading-tight">Centro de Buceo</span>
+                <span className="text-[9px] font-bold tracking-widest text-cyan-400 uppercase leading-none">Cuajiniquil · Costa Rica</span>
+              </div>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
               {t(
@@ -34,7 +37,7 @@ export default function Footer() {
                 <Facebook className="w-4 h-4" />
               </a>
               <a
-                href="https://wa.me/50688888888"
+                href="https://wa.me/50689848836"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-8 h-8 rounded-full bg-slate-800 flex items-center justify-center text-emerald-400 hover:bg-emerald-500 hover:text-white transition-colors"
@@ -85,11 +88,15 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-cyan-400 flex-shrink-0" />
-                <a href="" className="hover:text-cyan-400 transition-colors"></a>
+                <a href="tel:+50689848836" className="hover:text-cyan-400 transition-colors font-semibold text-white">
+                  +506 8984 8836
+                </a>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="w-4 h-4 text-cyan-400 flex-shrink-0" />
-                <a href="" className="hover:text-cyan-400 transition-colors"></a>
+                <a href="mailto:minorlara@hotmail.com" className="hover:text-cyan-400 transition-colors font-semibold text-white">
+                  minorlara@hotmail.com
+                </a>
               </li>
             </ul>
           </div>

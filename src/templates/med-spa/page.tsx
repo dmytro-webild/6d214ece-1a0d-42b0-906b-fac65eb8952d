@@ -37,7 +37,7 @@ export default function MedSpaTemplate() {
             title="Where Science Meets Beauty"
             description="Advanced aesthetic treatments in a serene, luxurious setting. Our board-certified specialists deliver natural-looking results tailored to you."
             primaryButton={{ text: "Book an Appointment", href: "#contact" }}
-            secondaryButton={{ text: "(555) 320-8800", href: "tel:5553208800" }}
+            secondaryButton={{ text: "+506 8984 8836", href: "tel:50689848836" }}
             imageSrc="https://storage.googleapis.com/webild/default/templates/med-spa/hero/hero.webp"
             avatarsSrc={[
               "https://storage.googleapis.com/webild/default/templates/med-spa/team/team-doctor-1.webp",
@@ -274,7 +274,7 @@ export default function MedSpaTemplate() {
             {
               title: "Contact",
               items: [
-                { label: "(555) 320-8800", href: "tel:5553208800" },
+                { label: "+506 8984 8836", href: "tel:50689848836" },
                 { label: "hello@lumieremedspa.com", href: "mailto:hello@lumieremedspa.com" },
                 { label: "Beverly Hills, CA" },
               ],
