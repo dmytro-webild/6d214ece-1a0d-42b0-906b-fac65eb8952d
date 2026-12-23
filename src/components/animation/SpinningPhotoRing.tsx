@@ -92,16 +92,27 @@ const SpinningPhotoRing = ({ items = DEFAULT_ITEMS }: SpinningPhotoRingProps) =>
 
         gsap.set(wrap, { rotation: 5 });
 
+        let isInView = true;
+        const io = new IntersectionObserver(([entry]) => {
+          isInView = entry.isIntersecting;
+        });
+        io.observe(wrap);
+
+        let settleTween: gsap.core.Tween | null = null;
+
         const observer = Observer.create({
           target: window,
           type: "wheel,scroll,touch",
           onChangeY: (self) => {
+            if (!isInView) return;
             const velocity = gsap.utils.clamp(-60, 60, self.velocityY * 0.005);
             spin.timeScale(velocity);
             const settle = { value: velocity };
-            gsap.to(settle, {
+            settleTween?.kill();
+            settleTween = gsap.to(settle, {
               value: velocity < 0 ? -1 : 1,
               duration: 1.2,
+              overwrite: "auto",
               onUpdate: () => {
                 spin.timeScale(settle.value);
               },
@@ -110,6 +121,8 @@ const SpinningPhotoRing = ({ items = DEFAULT_ITEMS }: SpinningPhotoRingProps) =>
         });
 
         return () => {
+          io.disconnect();
+          settleTween?.kill();
           draggable.kill();
           observer.kill();
         };

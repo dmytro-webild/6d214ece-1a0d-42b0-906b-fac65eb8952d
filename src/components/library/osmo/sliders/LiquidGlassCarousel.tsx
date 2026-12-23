@@ -228,7 +228,7 @@ const LiquidGlassCarousel = ({ items = defaultItems, wheel = "horizontal", lensC
       } catch {
         return undefined;
       }
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
       renderer.setSize(W, H, false);
       renderer.setClearColor(toColor(backgroundOf(wrapper), "#071524"), 1);
       const scene = new THREE.Scene();
@@ -391,7 +391,7 @@ const LiquidGlassCarousel = ({ items = defaultItems, wheel = "horizontal", lensC
         uRimLineWidth: { value: 0.003 },
         uVignette: { value: 0 },
         uVignetteSize: { value: 0.3 },
-        uSamples: { value: 16 },
+        uSamples: { value: narrow ? 8 : 10 },
       };
       const lensMat = new THREE.ShaderMaterial({ uniforms: lensUniforms, vertexShader, fragmentShader });
       const lensQuad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), lensMat);

@@ -365,7 +365,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
             <Reveal variant="up" delay={0.1} className="bg-card border border-white/10 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyan-400/50 transition-all">
               <div className="relative h-48 overflow-hidden">
-                <img src={UPLOADED_IMAGES.shark} alt="2-Tank Dive" className="w-full h-full object-cover" />
+                <img src={UPLOADED_IMAGES.shark} alt="2-Tank Dive" loading="lazy" decoding="async" className="w-full h-full object-cover" />
               </div>
               <div className="p-6 flex-grow flex flex-col justify-between space-y-4">
                 <div>
@@ -390,7 +390,7 @@ export default function HomePage() {
 
             <Reveal variant="up" delay={0.2} className="bg-card border border-white/10 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyan-400/50 transition-all">
               <div className="relative h-48 overflow-hidden">
-                <img src={UPLOADED_IMAGES.diver} alt="Discover Scuba" className="w-full h-full object-cover" />
+                <img src={UPLOADED_IMAGES.diver} alt="Discover Scuba" loading="lazy" decoding="async" className="w-full h-full object-cover" />
               </div>
               <div className="p-6 flex-grow flex flex-col justify-between space-y-4">
                 <div>
@@ -415,7 +415,7 @@ export default function HomePage() {
 
             <Reveal variant="up" delay={0.3} className="bg-card border border-white/10 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-cyan-400/50 transition-all">
               <div className="relative h-48 overflow-hidden">
-                <img src={UPLOADED_IMAGES.coastalReef} alt="Coastal Snorkeling Tour" className="w-full h-full object-cover" />
+                <img src={UPLOADED_IMAGES.coastalReef} alt="Coastal Snorkeling Tour" loading="lazy" decoding="async" className="w-full h-full object-cover" />
               </div>
               <div className="p-6 flex-grow flex flex-col justify-between space-y-4">
                 <div>
@@ -542,6 +542,8 @@ export default function HomePage() {
                 <img
                   src={UPLOADED_IMAGES.mainorBarracuda}
                   alt="Mainor diving underwater with giant school of fish in Cuajiniquil"
+                  loading="lazy"
+                  decoding="async"
                   className="w-full h-[480px] object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#030c17] via-transparent to-transparent" />
