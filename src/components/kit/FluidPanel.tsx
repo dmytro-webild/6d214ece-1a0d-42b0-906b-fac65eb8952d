@@ -167,9 +167,8 @@ const step = (now: number) => {
       it.colorAt = now;
       readColors(it);
     }
-    const rect = it.el.getBoundingClientRect();
-    const w = Math.max(1, Math.round(rect.width));
-    const h = Math.max(1, Math.round(rect.height));
+    const w = Math.max(1, it.el.clientWidth || 400);
+    const h = Math.max(1, it.el.clientHeight || 300);
     const scale = small() ? 0.36 : 0.48;
     const cw = Math.max(128, Math.round(w * scale));
     const ch = Math.max(96, Math.round(h * scale));

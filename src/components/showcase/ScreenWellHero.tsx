@@ -244,7 +244,17 @@ const ScreenWellHero = ({
     };
     window.addEventListener("pointermove", onPointer, { passive: true });
 
+    let sectionTop = 0;
+    let sectionHeight = 0;
+    const updateSectionBounds = () => {
+      const rect = section.getBoundingClientRect();
+      sectionTop = rect.top + window.scrollY;
+      sectionHeight = rect.height;
+    };
+    updateSectionBounds();
+
     const resize = () => {
+      updateSectionBounds();
       const w = host.clientWidth;
       const h = host.clientHeight;
       renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5) * budget.scale());
@@ -258,9 +268,10 @@ const ScreenWellHero = ({
     ro.observe(host);
 
     const progressFromScroll = () => {
-      const rect = section.getBoundingClientRect();
-      const total = rect.height - window.innerHeight;
-      return total > 0 ? clamp01(-rect.top / total) : 0;
+      const total = sectionHeight - window.innerHeight;
+      if (total <= 0) return 0;
+      const currentTop = sectionTop - window.scrollY;
+      return clamp01(-currentTop / total);
     };
 
     let raf = 0;
@@ -269,6 +280,7 @@ const ScreenWellHero = ({
     const syncVideos = () => videos.forEach((v) => (visible && !document.hidden ? v.play().catch(() => {}) : v.pause()));
     const io = new IntersectionObserver(([entry]) => {
       visible = entry.isIntersecting;
+      if (visible) updateSectionBounds();
       syncVideos();
     });
     io.observe(section);
